@@ -1,0 +1,18 @@
+# Python & IDE
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.vscode/
+*.log
+
+# Raw dataset & large binary caches (tránh vượt giới hạn 100 MB/file của GitHub)
+data/raw.zip
+data/raw/
+data/**/.cache_*.npz
+*.npz
+
+# Temporary files
+*.tmp
+~$*.docx

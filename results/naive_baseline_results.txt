@@ -1,0 +1,2 @@
+Mean HR of training set: 74.99 BPM
+Naive Baseline MAE on Validation set: 9.43 BPM
